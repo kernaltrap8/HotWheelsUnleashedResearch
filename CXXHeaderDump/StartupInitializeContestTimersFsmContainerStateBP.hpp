@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_StartupInitializeContestTimersFsmContainerStateBP_HPP
+#define UE4SS_SDK_StartupInitializeContestTimersFsmContainerStateBP_HPP
+
+class UStartupInitializeContestTimersFsmContainerStateBP_C : public UIgnitionOnlineOperationsWithLoginState
+{
+}; // Size: 0x1D8
+
+#endif

@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_LeaderboardOperationsBeforeRaceContainerFsmStateBP_HPP
+#define UE4SS_SDK_LeaderboardOperationsBeforeRaceContainerFsmStateBP_HPP
+
+class ULeaderboardOperationsBeforeRaceContainerFsmStateBP_C : public UIgnitionFsmContainerState
+{
+}; // Size: 0x110
+
+#endif

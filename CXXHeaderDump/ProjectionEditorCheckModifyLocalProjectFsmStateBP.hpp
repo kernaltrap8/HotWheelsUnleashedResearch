@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_ProjectionEditorCheckModifyLocalProjectFsmStateBP_HPP
+#define UE4SS_SDK_ProjectionEditorCheckModifyLocalProjectFsmStateBP_HPP
+
+class UProjectionEditorCheckModifyLocalProjectFsmStateBP_C : public UProjectionEditorCheckModifyLocalProjectFsmState
+{
+}; // Size: 0x58
+
+#endif

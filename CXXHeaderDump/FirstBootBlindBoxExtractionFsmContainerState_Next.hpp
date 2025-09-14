@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_FirstBootBlindBoxExtractionFsmContainerState_Next_HPP
+#define UE4SS_SDK_FirstBootBlindBoxExtractionFsmContainerState_Next_HPP
+
+class UFirstBootBlindBoxExtractionFsmContainerState_Next_C : public UFirstBootBlindBoxExtractionFsmContainerState
+{
+}; // Size: 0x118
+
+#endif

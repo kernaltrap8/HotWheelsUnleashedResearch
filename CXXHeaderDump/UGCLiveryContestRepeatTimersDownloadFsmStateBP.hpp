@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_UGCLiveryContestRepeatTimersDownloadFsmStateBP_HPP
+#define UE4SS_SDK_UGCLiveryContestRepeatTimersDownloadFsmStateBP_HPP
+
+class UUGCLiveryContestRepeatTimersDownloadFsmStateBP_C : public UUGCLiveryContestRepeatTimersDownloadCheckFsmState
+{
+}; // Size: 0x58
+
+#endif

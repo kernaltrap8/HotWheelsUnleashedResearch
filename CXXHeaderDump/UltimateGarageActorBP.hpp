@@ -1,0 +1,60 @@
+#ifndef UE4SS_SDK_UltimateGarageActorBP_HPP
+#define UE4SS_SDK_UltimateGarageActorBP_HPP
+
+class AUltimateGarageActorBP_C : public AUltimateGarageActor
+{
+    FPointerToUberGraphFrame UberGraphFrame;                                          // 0x0268 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape9;                     // 0x0270 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape8;                     // 0x0278 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape7;                     // 0x0280 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape6;                     // 0x0288 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape5;                     // 0x0290 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape4;                     // 0x0298 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape3;                     // 0x02A0 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape2;                     // 0x02A8 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape1;                     // 0x02B0 (size: 0x8)
+    class UAkComponent* Ak_RoaringSound;                                              // 0x02B8 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape_Top;                  // 0x02C0 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape_Middle;               // 0x02C8 (size: 0x8)
+    class UGameRespawnBox* GameRespawnGarage_4;                                       // 0x02D0 (size: 0x8)
+    class UGameRespawnBox* GameRespawnGarage_3;                                       // 0x02D8 (size: 0x8)
+    class UGameRespawnBox* GameRespawnGarage_2;                                       // 0x02E0 (size: 0x8)
+    class UGameRespawnBox* GameRespawnGarage_1;                                       // 0x02E8 (size: 0x8)
+    class USkeletalMeshComponent* Skeletal_Rex;                                       // 0x02F0 (size: 0x8)
+    class UTrackEditorCollisionShape* TrackEditorCollisionShape_Base;                 // 0x02F8 (size: 0x8)
+    class UBoxComponent* SnapShape;                                                   // 0x0300 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingLine;                                 // 0x0308 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_011;                             // 0x0310 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_010;                             // 0x0318 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_09;                              // 0x0320 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_08;                              // 0x0328 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_07;                              // 0x0330 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_012;                             // 0x0338 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_06;                              // 0x0340 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_05;                              // 0x0348 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_04;                              // 0x0350 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_02;                              // 0x0358 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_01;                              // 0x0360 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid_03;                              // 0x0368 (size: 0x8)
+    class UStartingPointComponent* Starting_point_12;                                 // 0x0370 (size: 0x8)
+    class UStartingPointComponent* Starting_point_11;                                 // 0x0378 (size: 0x8)
+    class UStartingPointComponent* Starting_point_10;                                 // 0x0380 (size: 0x8)
+    class UStartingPointComponent* Starting_point_09;                                 // 0x0388 (size: 0x8)
+    class UStartingPointComponent* Starting_point_08;                                 // 0x0390 (size: 0x8)
+    class UStartingPointComponent* Starting_point_07;                                 // 0x0398 (size: 0x8)
+    class UStartingPointComponent* Starting_point_05;                                 // 0x03A0 (size: 0x8)
+    class UStartingPointComponent* Starting_point_04;                                 // 0x03A8 (size: 0x8)
+    class UStartingPointComponent* Starting_point_06;                                 // 0x03B0 (size: 0x8)
+    class UStartingPointComponent* Starting_point_02;                                 // 0x03B8 (size: 0x8)
+    class UStartingPointComponent* Starting_point_01;                                 // 0x03C0 (size: 0x8)
+    class UStartingPointComponent* Starting_point_03;                                 // 0x03C8 (size: 0x8)
+    class UIgnitionStaticMeshComponent* StartingGrid;                                 // 0x03D0 (size: 0x8)
+    class UIgnitionSplineComponentBase* SPLINE_TRACK;                                 // 0x03D8 (size: 0x8)
+    class UIgnitionStaticMeshComponent* UltimateGarage_Structure;                     // 0x03E0 (size: 0x8)
+    class USceneComponent* DefaultSceneRoot;                                          // 0x03E8 (size: 0x8)
+
+    void PlayRoaringSound();
+    void ExecuteUbergraph_UltimateGarageActorBP(int32 EntryPoint);
+}; // Size: 0x3F0
+
+#endif
